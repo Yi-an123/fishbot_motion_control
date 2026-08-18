@@ -1,1 +1,6 @@
-.pio
+.pio/
+.vscode/
+include/
+lib/
+
+
